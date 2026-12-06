@@ -17,7 +17,7 @@
   --ink-dim: #aaa59c;
   --ink-faint: #6e6a63;
   --line: rgba(232, 228, 220, 0.14);
-  --accent: #e0893e;          /* the horizon in the title shot */
+  --accent: #f2711c;          /* Reach Orange, the A in the title */
   --accent-ink: #160c04;
   --gutter: clamp(16px, 5vw, 72px);
   --bar-height: 68px;
@@ -236,13 +236,13 @@ h3 { font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; }
 .hero__sky img { object-fit: cover; }
 /* The words run from 20% across to 57%, where the VIGIL's left arm starts in the picture: wide enough for both buttons in
    one row on a 1280-wide screen. */
-.hero__copy { position: absolute; left: 20%; top: 55%; width: 37%; }
+.hero__copy { position: absolute; left: 20%; top: 50%; width: 37%; }
 .hero__title img { width: 100%; filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.6)); }
-/* The trademark sign follows the whole title, so it sits at the top-right of UNKNOWN, whose letters end 84.3% across
-   the title image and start 83.5% down in the locked wordmark (2co·351). */
-.hero__title { position: relative; }
+/* The trademark sign follows the whole title, so it sits at the top-right of UNKNOWN, whose letters end 90.4% across
+   the title image and start 87.8% down in the title (2ct·331). The title is taller than the old one, so it is set narrower. */
+.hero__title { position: relative; width: 84%; }
 .hero__title::after {
-  content: "\2122"; position: absolute; left: 84.8%; top: 81.5%;
+  content: "\2122"; position: absolute; left: 91.2%; top: 86.4%;
   font-size: clamp(0.7rem, 1.1vw, 1.15rem); line-height: 1; color: var(--ink); text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
 }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: clamp(20px, 2.4vw, 34px); }
@@ -327,7 +327,7 @@ h3 { font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; }
 }
 @media (max-aspect-ratio: 5/4) {
   .hero__copy { left: var(--gutter); right: var(--gutter); top: calc(var(--top-height) + 5svh); width: auto; }
-  .hero__title { max-width: 560px; }
+  .hero__title { max-width: min(460px, 42svh); }
   /* 2026-11-04, from the phone review ("A little cramped", then "Move the button down and center the tag line don't
      cover the mech"): three bands. The title, the line and the countdown are centred at the top, the VIGIL stands a
      little smaller in the middle, and the two buttons sit side by side below its feet. `{CC}` the sizes. */
@@ -1275,7 +1275,7 @@ a.log__frame:hover { box-shadow: 0 0 0 1px var(--accent); }
 .log__title { margin: 0; font-size: 1.15rem; }
 
 /* the factions: a select screen in type and colour. The chosen house opens its creed and tints this section, never the page (site.js). */
-@property --accent { syntax: "<color>"; inherits: true; initial-value: #e0893e; }
+@property --accent { syntax: "<color>"; inherits: true; initial-value: #f2711c; }
 .factions.can-tint { transition: --accent 0.7s ease; }
 .factions { position: relative; }
 .factions > .wrap { position: relative; }
@@ -1542,10 +1542,10 @@ a.log__frame:hover { box-shadow: 0 0 0 1px var(--accent); }
 .foot__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; }
 .foot__brand { position: relative; display: flex; align-items: center; gap: 18px; text-decoration: none; }
 .foot__brand img:first-child { width: 34px; }
-.foot__wordmark { width: 200px; opacity: 0.9; }
-/* The trademark sign follows the whole title: just past UNKNOWN's last letter, which ends 80.8% across the 200 px
-   wordmark (after the 34 px monogram and the 18 px gap), raised to sit on the letters' top, 82.2% down its 52 px. */
-.foot__brand::after { content: "\2122"; position: absolute; left: calc(52px + 200px * 0.808 + 1px); top: 39px; font-size: 0.625rem; line-height: 1; color: var(--ink-faint); }
+.foot__wordmark { width: 150px; opacity: 0.95; }
+/* The trademark sign follows the whole title: just past UNKNOWN's last letter, which ends 90.4% across the 150 px
+   title (after the 34 px monogram and the 18 px gap), raised to sit on the letters' top, 87.8% down its 67 px. */
+.foot__brand::after { content: "\2122"; position: absolute; left: calc(52px + 150px * 0.904 + 2px); top: 56px; font-size: 0.625rem; line-height: 1; color: var(--ink-faint); }
 .foot__small { color: var(--ink-faint); font-size: 0.75rem; text-align: right; }
 .foot__small p { margin: 0; }
 @media (max-width: 640px) { .foot__small { text-align: left; } }
