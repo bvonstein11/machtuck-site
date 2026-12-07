@@ -27,7 +27,7 @@
 .drop__title-word {
   position: relative; margin: 0; padding: 0.16em 0.5em;
   font: 600 clamp(3rem, 10vw, 8.5rem)/0.95 var(--font-display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink);
-  text-shadow: 0 0 40px rgba(224, 137, 62, 0.35), 0 4px 30px rgba(0, 0, 0, 0.8);
+  text-shadow: 0 0 40px rgba(242, 113, 28, 0.35), 0 4px 30px rgba(0, 0, 0, 0.8);
 }
 .drop__title-word::before, .drop__title-word::after { content: ""; position: absolute; width: 0.42em; height: 0.42em; border: 2px solid var(--accent); }
 .drop__title-word::before { left: 0; top: 0; border-right: 0; border-bottom: 0; }

@@ -22,7 +22,7 @@
   const smooth = (k) => { k = clamp(k, 0, 1); return k * k * (3 - 2 * k); };
   function rng(seed) { let s = seed >>> 0; return () => { s = (Math.imul(s ^ (s >>> 15), 2246822519) + 0x9e3779b9) >>> 0; s ^= s >>> 13; return (s >>> 0) / 4294967296; }; }
   const rgba = (c, a) => `rgba(${c},${a})`;
-  const ACC = "224,137,62", COOL = "170,205,255", SUN = "255,214,150", WHITE = "255,250,240", EMBER = "255,180,110", CREAM = "255,236,205";
+  const ACC = "242,113,28", COOL = "170,205,255", SUN = "255,214,150", WHITE = "255,250,240", EMBER = "255,180,110", CREAM = "255,236,205";
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
 
   // ── the words: each headline word lands on its own ──────────────────────────────────────────────────────────────
@@ -366,7 +366,7 @@
     g.textAlign = "left"; g.globalAlpha = 0.75 * a; g.fillStyle = "rgb(232,228,220)"; g.fillText("SIGNAL · THE REACH", gutter, y0 - amp * 1.9);
     if (pen > 0.62) {
       const on = calm || Math.floor(s * 1.4) % 2 === 0;
-      g.textAlign = "right"; g.globalAlpha = (on ? 0.95 : 0.35) * a; g.fillStyle = "rgb(224,137,62)"; g.fillText("NO SIGNAL", W - gutter - rail, portrait ? y0 + amp * 1.9 + 11 * dpr : y0 - amp * 1.9);
+      g.textAlign = "right"; g.globalAlpha = (on ? 0.95 : 0.35) * a; g.fillStyle = "rgb(242,113,28)"; g.fillText("NO SIGNAL", W - gutter - rail, portrait ? y0 + amp * 1.9 + 11 * dpr : y0 - amp * 1.9);
     }
     if (g.letterSpacing !== undefined) g.letterSpacing = "0px";
   }

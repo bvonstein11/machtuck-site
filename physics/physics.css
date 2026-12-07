@@ -68,7 +68,7 @@
 .chip:hover { background: rgba(60, 40, 24, 0.82); }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .chip--quiet { border-style: dashed; }
-.act { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 64px; width: 100%; padding: 0 22px; border: 0; background: var(--accent); color: var(--accent-ink); font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; box-shadow: 0 8px 26px rgba(224, 137, 62, 0.42); }
+.act { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 64px; width: 100%; padding: 0 22px; border: 0; background: var(--accent); color: var(--accent-ink); font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; box-shadow: 0 8px 26px rgba(242, 113, 28, 0.42); }
 [data-jets], [data-walk] { touch-action: none; }   /* a hold, never a scroll */
 .act small { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.04em; font-weight: 400; text-transform: none; }
 .act:hover { background: #f0a25c; }
@@ -137,7 +137,7 @@
 .part b { font-family: var(--font-mono); font-weight: 400; font-size: 0.64rem; letter-spacing: 0; white-space: nowrap; }
 .part span { font-family: var(--font-mono); font-size: 0.6rem; color: rgba(255, 244, 232, 0.76); white-space: nowrap; }
 .part:hover { background: rgba(250, 240, 228, 0.24); }
-.part[aria-pressed="true"] { background: rgba(224, 137, 62, 0.86); border-color: #ffc98f; color: #1a0c02; }
+.part[aria-pressed="true"] { background: rgba(242, 113, 28, 0.86); border-color: #ffc98f; color: #1a0c02; }
 .part[aria-pressed="true"] span { color: #2a1404; }
 @media (max-width: 1180px) { .tray__parts { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .tray__parts { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

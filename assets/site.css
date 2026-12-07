@@ -469,7 +469,7 @@ h3 { font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; }
   margin: 0 0 6px auto; padding: 8px 14px; border: 0; background: none; box-shadow: inset 0 0 0 1px var(--accent);
   color: var(--accent); font-size: 0.66rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase;
 }
-.maker__shuffle:hover { background: rgba(224, 137, 62, 0.12); }
+.maker__shuffle:hover { background: rgba(242, 113, 28, 0.12); }
 .maker__panel { min-height: 196px; }
 .maker__row + .maker__row, .maker__row + .maker__hint, .maker__hint + .maker__row { margin-top: 14px; }
 .maker__label { margin: 0 0 8px; color: var(--ink-faint); font: 400 0.6rem/1 var(--font-mono); letter-spacing: 0.18em; text-transform: uppercase; }
@@ -488,7 +488,7 @@ h3 { font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; }
   color: var(--ink-dim); font-size: 0.66rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
 }
 .maker__chip:hover:not(:disabled) { color: var(--ink); }
-.maker__chip[aria-pressed="true"] { color: var(--ink); background: rgba(224, 137, 62, 0.12); box-shadow: inset 0 0 0 1px var(--accent); }
+.maker__chip[aria-pressed="true"] { color: var(--ink); background: rgba(242, 113, 28, 0.12); box-shadow: inset 0 0 0 1px var(--accent); }
 .maker__chip:disabled { opacity: 0.38; cursor: default; }
 .maker__chip--split { display: inline-flex; flex-direction: column; align-items: center; gap: 7px; min-width: 66px; padding: 9px 6px 8px; font-size: 0.54rem; letter-spacing: 0.08em; }
 .maker__split {
@@ -644,7 +644,7 @@ h3 { font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; }
   background: #07090d; box-shadow: 0 0 0 1px rgba(232, 228, 220, 0.3); transition: background 0.3s, box-shadow 0.3s;
 }
 .valor__rung.is-earned::before { background: rgba(var(--tone), 0.9); box-shadow: 0 0 0 1px rgba(var(--tone), 0.9); }
-.valor__rung.is-current::before { background: var(--accent); box-shadow: 0 0 0 3px rgba(224, 137, 62, 0.25), 0 0 12px rgba(224, 137, 62, 0.6); }
+.valor__rung.is-current::before { background: var(--accent); box-shadow: 0 0 0 3px rgba(242, 113, 28, 0.25), 0 0 12px rgba(242, 113, 28, 0.6); }
 .valor__rung img { width: 82%; max-width: 74px; height: auto; margin-top: 14px; opacity: 0.32; filter: grayscale(0.7); transition: opacity 0.3s, filter 0.3s, transform 0.3s; }
 .valor__rung.is-earned img { opacity: 0.7; filter: grayscale(0); }
 .valor__rung.is-current img { opacity: 1; transform: scale(1.12); }
@@ -1441,7 +1441,7 @@ a.log__frame:hover { box-shadow: 0 0 0 1px var(--accent); }
 .join__art img { width: 100%; }
 .join::before {
   content: ""; position: absolute; inset: 0;
-  background: radial-gradient(ellipse at 20% 50%, rgba(224, 137, 62, 0.12), transparent 60%);
+  background: radial-gradient(ellipse at 20% 50%, rgba(242, 113, 28, 0.12), transparent 60%);
 }
 .join__inner { position: relative; }
 .join h2 { max-width: none; font-size: clamp(2.6rem, 6.4vw, 5.2rem); }
@@ -1655,7 +1655,7 @@ html.is-boarding::after { content: ""; position: fixed; inset: 0; z-index: 300; 
 .presskit__trailer a { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--bg-raise); box-shadow: inset 0 0 0 1px var(--line); }
 .presskit__trailer img { width: 100%; height: 100%; object-fit: cover; }
 .presskit__trailer p { margin: 8px 0 0; color: var(--ink-faint); font: 400 0.66rem/1.4 var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; }
-.presskit__creators { margin-top: 60px; padding: clamp(20px, 3vw, 36px); background: radial-gradient(ellipse at 15% 0%, rgba(224, 137, 62, 0.13), transparent 62%); box-shadow: inset 0 0 0 1px var(--line); }
+.presskit__creators { margin-top: 60px; padding: clamp(20px, 3vw, 36px); background: radial-gradient(ellipse at 15% 0%, rgba(242, 113, 28, 0.13), transparent 62%); box-shadow: inset 0 0 0 1px var(--line); }
 .presskit__creators h2 { margin-top: 0; }
 .doc .presskit__creators .lead { margin: 0 0 8px; }
 
@@ -1697,7 +1697,7 @@ html.is-boarding::after { content: ""; position: fixed; inset: 0; z-index: 300; 
   background: rgba(7, 9, 13, 0.82); color: var(--ink-dim); cursor: pointer; transition: color 0.2s ease, border-color 0.2s ease;
 }
 .frontmap__tool svg { width: 18px; height: 18px; }
-.frontmap__tool:hover { color: var(--ink); border-color: rgba(224, 137, 62, 0.6); }
+.frontmap__tool:hover { color: var(--ink); border-color: rgba(242, 113, 28, 0.6); }
 .frontmap__tool:focus-visible { outline: 1px solid var(--accent); outline-offset: 2px; }
 .frontmap__needle { transform-origin: 12px 12px; transition: transform 0.12s linear; }
 .frontmap__north { color: var(--accent); }
@@ -1806,7 +1806,7 @@ html.has-frontmap-full, html.has-frontmap-full body { overflow: hidden; }
   position: absolute; inset: 0; transform-origin: 0 50%; transform: scaleX(0);
   background: linear-gradient(90deg, rgba(232, 228, 220, 0.3), var(--ink));
 }
-.bench.is-over .bench__fill { background: linear-gradient(90deg, rgba(224, 137, 62, 0.4), var(--accent)); }
+.bench.is-over .bench__fill { background: linear-gradient(90deg, rgba(242, 113, 28, 0.4), var(--accent)); }
 .bench__mow { position: absolute; top: -4px; bottom: -4px; width: 1px; background: var(--accent); }
 .bench__mow-label {   /* under the bar, so it never meets the figure above it */
   position: absolute; right: 5px; top: calc(100% + 4px); white-space: nowrap; font: 400 0.5rem/1 var(--font-mono); letter-spacing: 0.16em;
@@ -1832,7 +1832,7 @@ html.has-frontmap-full, html.has-frontmap-full body { overflow: hidden; }
 .bench__loadout-lb { font: 400 0.58rem/1 var(--font-mono); letter-spacing: 0.04em; color: var(--ink-faint); font-variant-numeric: tabular-nums; white-space: nowrap; }
 /* the chosen loadout lights at the same instant its name changes; only the hover eases */
 .bench__loadout:hover { color: var(--ink); box-shadow: inset 0 0 0 1px rgba(232, 228, 220, 0.3); transition: box-shadow 0.25s, color 0.25s; }
-.bench__loadout[aria-pressed="true"] { color: var(--ink); background: rgba(224, 137, 62, 0.07); box-shadow: inset 0 0 0 1px var(--accent); }
+.bench__loadout[aria-pressed="true"] { color: var(--ink); background: rgba(242, 113, 28, 0.07); box-shadow: inset 0 0 0 1px var(--accent); }
 .bench__loadout:focus-visible, .bench__paint:focus-visible { outline: 1px solid var(--accent); outline-offset: 2px; }
 
 /* Narrow: the mech on top, the sheet under it, and the loadouts at the foot. */

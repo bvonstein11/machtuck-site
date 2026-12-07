@@ -15,7 +15,7 @@
 .spin { margin: 0; }
 .spin__stage {
   position: relative; aspect-ratio: 4 / 5; overflow: hidden; cursor: grab; touch-action: pan-y; user-select: none;
-  background: radial-gradient(ellipse at 50% 88%, rgba(224, 137, 62, 0.16), transparent 55%), radial-gradient(circle at 50% 45%, #141a22, #07090d 70%);
+  background: radial-gradient(ellipse at 50% 88%, rgba(242, 113, 28, 0.16), transparent 55%), radial-gradient(circle at 50% 45%, #141a22, #07090d 70%);
   box-shadow: 0 0 0 1px var(--line);
 }
 .spin__stage:active { cursor: grabbing; }
@@ -69,7 +69,7 @@
   background: rgba(232, 228, 220, 0.03); border: 0; box-shadow: inset 0 0 0 1px var(--line); transition: color 0.2s, box-shadow 0.2s, background 0.2s;
 }
 .preset:hover { color: var(--ink); box-shadow: inset 0 0 0 1px rgba(232, 228, 220, 0.3); }
-.preset[aria-pressed="true"] { color: var(--ink); background: rgba(224, 137, 62, 0.08); box-shadow: inset 0 0 0 1px var(--accent); }
+.preset[aria-pressed="true"] { color: var(--ink); background: rgba(242, 113, 28, 0.08); box-shadow: inset 0 0 0 1px var(--accent); }
 .preset:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .preset__name { font: 600 0.74rem/1 var(--font); letter-spacing: 0.14em; text-transform: uppercase; }
 .preset__lb { font: 400 0.62rem/1 var(--font-mono); color: var(--ink-faint); font-variant-numeric: tabular-nums; }
@@ -88,7 +88,7 @@
 .hardpoint__weight { grid-area: weight; justify-self: end; font: 400 0.76rem/1 var(--font-mono); color: var(--ink-dim); font-variant-numeric: tabular-nums; }
 .hardpoint__change {
   grid-area: change; justify-self: end; display: inline-flex; align-items: center; gap: 8px; padding: 7px 10px;
-  font: 600 0.62rem/1 var(--font); letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); box-shadow: inset 0 0 0 1px rgba(224, 137, 62, 0.45);
+  font: 600 0.62rem/1 var(--font); letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); box-shadow: inset 0 0 0 1px rgba(242, 113, 28, 0.45);
 }
 .hardpoint__change::after { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); transition: transform 0.2s; }
 .hardpoint.is-open .hardpoint__change::after { transform: translateY(1px) rotate(-135deg); }
@@ -102,7 +102,7 @@
   padding: 11px 12px; background: rgba(232, 228, 220, 0.04); border: 0; box-shadow: inset 0 0 0 1px transparent; color: var(--ink); text-align: left; cursor: pointer; font: inherit;
 }
 .choice:hover { background: rgba(232, 228, 220, 0.08); }
-.choice[aria-pressed="true"] { background: rgba(224, 137, 62, 0.08); box-shadow: inset 0 0 0 1px var(--accent); }
+.choice[aria-pressed="true"] { background: rgba(242, 113, 28, 0.08); box-shadow: inset 0 0 0 1px var(--accent); }
 .choice:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .choice__name { grid-area: name; font-weight: 600; letter-spacing: 0.05em; }
 .choice__weight { grid-area: weight; font: 400 0.72rem/1 var(--font-mono); color: var(--ink-dim); font-variant-numeric: tabular-nums; }
@@ -141,7 +141,7 @@
 .dock.is-changed .dock__readout b, .dock.is-changed .dock__stats b { color: var(--accent); }
 .dock__bar { position: relative; height: 6px; margin-bottom: 14px; background: rgba(232, 228, 220, 0.08); box-shadow: inset 0 0 0 1px rgba(232, 228, 220, 0.06); }
 .dock__fill { position: absolute; inset: 0 auto 0 0; width: 0; background: linear-gradient(90deg, rgba(232, 228, 220, 0.25), var(--ink)); transition: width 0.4s ease, background 0.3s; }
-.dock.is-over .dock__fill { background: linear-gradient(90deg, rgba(224, 137, 62, 0.4), #e8564b); }
+.dock.is-over .dock__fill { background: linear-gradient(90deg, rgba(242, 113, 28, 0.4), #e8564b); }
 .dock__mow { position: absolute; top: -4px; bottom: -4px; width: 1px; background: var(--accent); }
 .dock__mow span { position: absolute; top: calc(100% + 4px); left: 50%; transform: translateX(-50%); font: 400 0.56rem/1 var(--font-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
 .dock__load { margin: 0; font-size: 0.8rem; line-height: 1.4; color: var(--ink-dim); }
