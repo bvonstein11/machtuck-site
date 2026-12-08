@@ -16,6 +16,7 @@ const ORBIT_ON = "2027-10-22";
  */
 const PUBLISHED_LOGS = [
   { log: "01", stamp: "3341-05-07 21:47", url: "https://youtu.be/3S6ZinguqzM", poster: "/assets/img/log-01.webp" },
+  { log: "02", stamp: "3341-07-26 23:12", url: "https://youtu.be/VgWYSPX3IOg", poster: "/assets/img/log-02.webp" },
 ];
 
 /** The crew card in VOYAGE LOGS (CR-8): who records the logs, shown once a log is out. Her first name and her role
