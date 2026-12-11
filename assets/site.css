@@ -236,14 +236,14 @@ h3 { font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; }
 .hero__sky img { object-fit: cover; }
 /* The words run from 20% across to 57%, where the VIGIL's left arm starts in the picture: wide enough for both buttons in
    one row on a 1280-wide screen. */
-.hero__copy { position: absolute; left: 20%; top: 50%; width: 37%; }
+.hero__copy { position: absolute; left: 20%; top: 55%; width: 37%; }
 .hero__title img { width: 100%; filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.6)); }
-/* The trademark sign follows the whole title, so it sits at the top-right of UNKNOWN, whose letters end 90.4% across
-   the title image and start 87.8% down in the title (2ct·331). The title is taller than the old one, so it is set narrower. */
-.hero__title { position: relative; width: 84%; }
+/* The trademark sign stands on the line of REACH, right of the H, as in the locked title (2ct·374): the H's foot ends 98% across the
+   title image, 76.8% down. */
+.hero__title { position: relative; }
 .hero__title::after {
-  content: "\2122"; position: absolute; left: 91.2%; top: 86.4%;
-  font-size: clamp(0.7rem, 1.1vw, 1.15rem); line-height: 1; color: var(--ink); text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+  content: "\2122"; position: absolute; left: 98.8%; top: 76.8%; translate: 0 -64%;
+  font-size: clamp(0.62rem, 0.95vw, 1rem); line-height: 1; color: var(--ink); text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
 }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: clamp(20px, 2.4vw, 34px); }
 /* 2026-11-04 (CR-17) — what the game is, under the title on the first screen. */
@@ -296,7 +296,7 @@ h3 { font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; }
 @media (max-aspect-ratio: 5/4) {
   .hero__stage { inset: 0; left: 0; top: 0; width: 100%; height: 100%; aspect-ratio: auto; transform: none; }
   /* 2026-11-24: the VIGIL is part of the picture now. On a phone it stands in the room between the countdown and the
-     buttons, as the cut-out VIGIL did, and fills that room: the words end at the bar plus 5svh plus the title (1600x455, as
+     buttons, as the cut-out VIGIL did, and fills that room: the words end at the bar plus 5svh plus the title (1600x470, as
      wide as the screen up to 560px) plus about 100px for the line and the countdown; the buttons start 160px up. In the
      picture the VIGIL runs from 9% to 90% of its height, so the picture is the room / 0.81 tall and starts 11.1% of the room
      above it; its sky above and its ground below run behind the words and the buttons. It is the screen's full width (a
@@ -304,7 +304,7 @@ h3 { font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; }
      mobile optimized"), cropped round the VIGIL, and fades top and bottom into the page. `translate`, not `transform`: the
      parallax owns that. {CC} */
   .hero__sky {
-    --room-top: calc(var(--top-height) + 5svh + min(100vw - 2 * var(--gutter), 560px) * 0.2844 + 100px);
+    --room-top: calc(var(--top-height) + 5svh + min(100vw - 2 * var(--gutter), 560px) * 0.294 + 100px);
     --room-foot: calc(160px + env(safe-area-inset-bottom, 0px));
     --room: calc(max(100svh, 560px) - var(--room-top) - var(--room-foot));
     inset: auto; left: 50%; translate: -50% 0; height: auto;
@@ -327,7 +327,7 @@ h3 { font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; }
 }
 @media (max-aspect-ratio: 5/4) {
   .hero__copy { left: var(--gutter); right: var(--gutter); top: calc(var(--top-height) + 5svh); width: auto; }
-  .hero__title { max-width: min(460px, 42svh); }
+  .hero__title { max-width: min(560px, 60svh); }
   /* 2026-11-04, from the phone review ("A little cramped", then "Move the button down and center the tag line don't
      cover the mech"): three bands. The title, the line and the countdown are centred at the top, the VIGIL stands a
      little smaller in the middle, and the two buttons sit side by side below its feet. `{CC}` the sizes. */
@@ -1542,10 +1542,10 @@ a.log__frame:hover { box-shadow: 0 0 0 1px var(--accent); }
 .foot__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; }
 .foot__brand { position: relative; display: flex; align-items: center; gap: 18px; text-decoration: none; }
 .foot__brand img:first-child { width: 34px; }
-.foot__wordmark { width: 150px; opacity: 0.95; }
-/* The trademark sign follows the whole title: just past UNKNOWN's last letter, which ends 90.4% across the 150 px
-   title (after the 34 px monogram and the 18 px gap), raised to sit on the letters' top, 87.8% down its 67 px. */
-.foot__brand::after { content: "\2122"; position: absolute; left: calc(52px + 150px * 0.904 + 2px); top: 56px; font-size: 0.625rem; line-height: 1; color: var(--ink-faint); }
+.foot__wordmark { width: 190px; opacity: 0.95; }
+/* The trademark sign stands on the line of REACH, right of the H's foot: 98% across the 190 px title (after the 34 px monogram and
+   the 18 px gap), 76.4% down its 57 px. */
+.foot__brand::after { content: "\2122"; position: absolute; left: calc(52px + 190px * 0.98 + 2px); top: 37px; font-size: 0.625rem; line-height: 1; color: var(--ink-faint); }
 .foot__small { color: var(--ink-faint); font-size: 0.75rem; text-align: right; }
 .foot__small p { margin: 0; }
 @media (max-width: 640px) { .foot__small { text-align: left; } }
